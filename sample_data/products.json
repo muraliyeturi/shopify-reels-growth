@@ -1,0 +1,14 @@
+[
+  {"id": "gid://shopify/Product/1001", "handle": "everyday-linen-tote", "title": "Everyday Linen Tote",
+   "description": "Heavyweight washed linen tote with an inner zip pocket and leather handles. Fits a 15-inch laptop.",
+   "price": "48.00", "currency": "USD", "inventory": 140, "image_urls": []},
+  {"id": "gid://shopify/Product/1002", "handle": "cold-brew-kit", "title": "Cold Brew Starter Kit",
+   "description": "Glass carafe, reusable mesh filter and our medium-roast coarse grind. Smooth cold brew in 12 hours.",
+   "price": "36.00", "currency": "USD", "inventory": 60, "image_urls": []},
+  {"id": "gid://shopify/Product/1003", "handle": "lavender-sleep-mist", "title": "Lavender Sleep Mist",
+   "description": "Pillow mist with lavender and chamomile essential oils. 100 ml, cruelty-free.",
+   "price": "22.00", "currency": "USD", "inventory": 8, "image_urls": []},
+  {"id": "gid://shopify/Product/1004", "handle": "ceramic-pour-over", "title": "Ceramic Pour-Over Dripper",
+   "description": "Hand-glazed stoneware dripper with spiral ribs for an even extraction. Fits most mugs.",
+   "price": "29.00", "currency": "USD", "inventory": 75, "image_urls": []}
+]
